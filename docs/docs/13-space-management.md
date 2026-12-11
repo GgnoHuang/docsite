@@ -11,7 +11,7 @@ On the **Space Management** page, you have full control over your storage resour
 
 ## **Notice of Snapshot and Image Billing Policy Update**
 
-To provide users with a more flexible and efficient way to manage environments and data, the platform will update the quota and billing mechanism for Snapshot and Image services effective December 1, 2026, at 00:00 (UTC+8).
+To provide users with a more flexible and efficient way to manage environments and data, the platform will update the quota and billing mechanism for Snapshot and Image services effective January 1, 2027, at 00:00 (UTC+8).
 After the update, Storage package quotas will apply exclusively to Datadrive storage. Snapshot and Image resources will no longer consume Storage quotas and will instead be billed based on their actual storage usage with hourly billing.
 The updated billing rules are as follows:
 - Billing rate: 0.0001 credits/hour/GB
